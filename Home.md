@@ -68,3 +68,20 @@ Het grootste probleem bij een trage FCP (First Contentful Paint) ligt vaak bij b
 
 # Speed Index (SI)
 
+<img width="479" alt="image" src="https://user-images.githubusercontent.com/34092733/236443184-79a86b1c-daf1-4dfc-8c71-f702a1324fa6.png">
+
+
+De Speed Index meet de snelheid waarmee content visueel wordt weergegeven tijdens het laden van een webpagina, zoals de naam al aangeeft. 
+
+De maximale tijd die hiervoor wordt aanbevolen is 3,4 seconden. Wanneer de laadtijd langer is dan deze aanbevolen tijd, kan dit leiden tot verminderde prestaties en een slechtere gebruikerservaring. De Speed Index van Steam is echter 4,6 seconden, wat aangeeft dat er nog ruimte is voor verbetering om de laadtijd te verkorten en de prestaties van de website te verbeteren.
+
+# Total Blocking Time (TBT)
+
+<img width="476" alt="image" src="https://user-images.githubusercontent.com/34092733/236443533-5a8cf9f6-74a4-4728-a887-18db1714306c.png">
+
+
+Total Blocking Time is de laatste van de vijf metrics en meet de totale tijd tussen de First Contentful Paint (FCP) en de Time to Interactive (TTI). Deze metric gebruikt milliseconden en om een snelle website te garanderen, wordt aanbevolen om een maximale Total Blocking Time van 200 milliseconden te hebben. Dit betekent dat de website binnen deze tijd moet reageren op de interactie van de gebruiker, zoals het klikken op een link of het invullen van een formulier. Een hogere Total Blocking Time kan leiden tot een trage en frustrerende gebruikerservaring.
+
+<img width="947" alt="image" src="https://user-images.githubusercontent.com/34092733/236444076-87c0202d-1e56-49ca-a01b-e046fc2ef17b.png">
+
+Je ziet hier dat het grootste probleem is dat er veel code van een 3e partij wordt gebruikt. Door dit te beperken kan je al een veel betere TBT hebben.
