@@ -40,6 +40,31 @@ Het grootste probleem ligt hem in de plaatjes die getoond worden. Het zijn namel
 <img width="958" alt="image" src="https://user-images.githubusercontent.com/34092733/236439559-6605799b-cee8-494a-8f58-0d33439be1d4.png">
  
 
+# Cumulative Layout Shift (CLS)
+
+<img width="458" alt="image" src="https://user-images.githubusercontent.com/34092733/236440021-28bb1dc0-ebd8-4e8b-a731-5eb5370cf6a3.png">
 
 
+CLS (Cumulative Layout Shift) is een meetwaarde die de visuele stabiliteit van een website tijdens het laden bewaakt. Tijdens het laden van de pagina kunnen elementen mogelijk verschuiven, waardoor de layout van de site kan veranderen. Hoe hoger de score, hoe instabieler de site is binnen de viewport. Steam heeft een score van 0.15 wat niet al te best is.
+
+Als je een "width" en "height" specificatie opgeeft voor afbeeldingen en andere elementen op een webpagina, kan dit voorkomen dat de content voortdurend op het scherm verschuift. Dit zorgt voor een meer consistente gebruikerservaring en kan bijdragen aan de visuele stabiliteit van de site.
+
+<img width="945" alt="image" src="https://user-images.githubusercontent.com/34092733/236440958-24185a03-bce0-42d0-ad8f-ea98468e1ac0.png">
+
+
+# First Contentful Paint (FCP)
+
+<img width="493" alt="image" src="https://user-images.githubusercontent.com/34092733/236441589-b6053f0e-e6ab-49d8-82fa-06b659b29e63.png">
+
+FCP (First Contentful Paint) lijkt sterk op LCP omdat beide metingen de tijd bijhouden die nodig is om de inhoud van een webpagina te laden. Het belangrijkste verschil tussen deze twee metrics is dat FCP, zoals de naam al aangeeft, kijkt naar het eerste element dat geladen is op de pagina. In de onderstaande filmrol kun je zien dat dit bijvoorbeeld de achtergrond kan zijn waarin een afbeelding wordt geladen.
+
+<img width="945" alt="image" src="https://user-images.githubusercontent.com/34092733/236441805-dacccda5-f844-47c1-ad97-642cabfe5bae.png">
+
+In een ideale wereld zou de FCP (First Contentful Paint) snelheid minder dan 1,8 seconden moeten zijn om een goede gebruikerservaring te bieden. Met een tijd van 4,6 seconden is er duidelijk nog veel ruimte voor verbetering.
+
+<img width="953" alt="image" src="https://user-images.githubusercontent.com/34092733/236442428-746022f6-58f8-4020-b0cd-0c7d3db1a7d0.png">
+
+Het grootste probleem bij een trage FCP (First Contentful Paint) ligt vaak bij bronnen die de weergave blokkeren. Het is het beste om deze bronnen te verwijderen of weg te laten. Een andere mogelijke oplossing is het verwijderen van ongebruikte CSS, wat kan bijdragen aan een snellere laadtijd van de pagina.
+
+# Speed Index (SI)
 
